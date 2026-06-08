@@ -167,6 +167,18 @@ export default function Header() {
         )}
         <a href={`mailto:${siteConfig.email}`} className={styles.mobileCta}>Contact Us</a>
       </div>
+
+      <button
+        type="button"
+        className={`${styles.scrollTop} ${showScrollButton ? styles.scrollTopVisible : ''}`}
+        onClick={() => window.scrollTo({ top: 0, behavior: 'smooth' })}
+        aria-label="Scroll to top"
+        title="Scroll to top"
+      >
+        <svg viewBox="0 0 24 24" fill="none" aria-hidden="true">
+          <path d="M12 19V5M5 12l7-7 7 7" stroke="currentColor" strokeWidth="1.8" strokeLinecap="round" strokeLinejoin="round" />
+        </svg>
+      </button>
     </>
   );
 }
