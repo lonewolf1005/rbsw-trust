@@ -1,0 +1,70 @@
+/* ProjectCard v3 */
+.card {
+  background: var(--color-white);
+  border: 1px solid var(--color-slate-200);
+  border-radius: var(--radius-xl);
+  overflow: hidden;
+  transition: all var(--transition-base);
+}
+
+.card:hover {
+  box-shadow: var(--shadow-xl);
+  transform: translateY(-4px);
+}
+
+.imageArea {
+  height: 170px;
+  background: linear-gradient(135deg, var(--color-blue-800), var(--color-blue-600));
+  display: flex; align-items: center; justify-content: center;
+  position: relative; overflow: hidden;
+}
+
+.imageArea::after {
+  content: '';
+  position: absolute; inset: 0;
+  background: radial-gradient(circle at 30% 70%, rgba(247, 168, 27, 0.1) 0%, transparent 50%);
+}
+
+.imageIcon {
+  width: 44px; height: 44px;
+  opacity: 0.2;
+  color: var(--color-gold-300);
+}
+
+.cardBody { padding: var(--space-5); }
+.cardBadge { margin-bottom: var(--space-3); }
+
+.cardTitle {
+  font: var(--text-h4);
+  color: var(--color-slate-900);
+  margin-bottom: var(--space-3);
+  line-height: 1.35;
+}
+
+.cardDesc {
+  font: var(--text-body-sm);
+  color: var(--color-text-secondary);
+  line-height: 1.7;
+  display: -webkit-box;
+  -webkit-line-clamp: 3;
+  -webkit-box-orient: vertical;
+  overflow: hidden;
+}
+
+.cardImpact {
+  margin-top: var(--space-4);
+  padding-top: var(--space-3);
+  border-top: 1px solid var(--color-slate-100);
+  display: flex; align-items: center; gap: var(--space-2);
+  font: var(--text-caption);
+  color: var(--color-gold-600);
+  letter-spacing: var(--ls-wide);
+  text-transform: uppercase;
+}
+
+.impactDot {
+  width: 6px; height: 6px;
+  border-radius: var(--radius-full);
+  background: var(--color-gold-500);
+  flex-shrink: 0;
+}

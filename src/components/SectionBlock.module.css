@@ -1,0 +1,6 @@
+/* SectionBlock v3 */
+.section { position: relative; }
+.white { background: var(--color-white); }
+.offwhite { background: var(--color-slate-50); }
+.navy { background: var(--color-blue-800); color: #fff; }
+.navyDark { background: var(--color-blue-900); color: #fff; }

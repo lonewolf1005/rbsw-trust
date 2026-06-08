@@ -1,0 +1,21 @@
+export const siteConfig = {
+  name: 'RBSW Trust',
+  fullName: 'Rotary Bangalore Southwest Trust',
+  clubName: 'Rotary Club of Bangalore Southwest',
+  tagline: 'Building Legacy. Scaling Impact.',
+  description: 'The philanthropic trust of Rotary Club of Bangalore Southwest — building on four decades of community service to create lasting, scalable impact across healthcare, education, and social welfare.',
+  established: 1981,
+  charteredDate: '14th December 1981',
+  sponsoredBy: 'Rotary Club of Bangalore South',
+  meetingDay: 'Tuesday',
+  meetingTime: '7:00 PM',
+  meetingVenue: 'Meenakshi ENT Specialty Centre (MENTS), #2232, 23rd Cross Road, BSK 2nd Stage, Bengaluru – 560070',
+  email: 'trust@rbsw.org',
+  phone: '+91 99800 10819',
+  website: 'https://rbsw.org',
+  sponsoredClubs: [
+    'Rotary Club of Bangalore J. P. Nagar',
+    'Rotary Bangalore Knowledge City',
+    'Rotary Chikkaballapur',
+  ],
+};

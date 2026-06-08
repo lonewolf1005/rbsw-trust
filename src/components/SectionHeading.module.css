@@ -1,0 +1,42 @@
+/* SectionHeading v3 */
+.heading { margin-bottom: var(--space-7); }
+.centered { text-align: center; }
+.centered .subtitle { margin-left: auto; margin-right: auto; }
+
+.overline {
+  display: block;
+  font: var(--text-overline);
+  letter-spacing: var(--ls-wider);
+  text-transform: uppercase;
+  color: var(--color-blue-600);
+  margin-bottom: var(--space-3);
+}
+
+.onDark .overline { color: var(--color-gold-400); }
+
+.title {
+  font: var(--text-h2);
+  letter-spacing: var(--ls-tight);
+  color: var(--color-slate-900);
+}
+
+.onDark .title { color: #fff; }
+
+.subtitle {
+  margin-top: var(--space-3);
+  font: var(--text-body);
+  color: var(--color-text-secondary);
+  max-width: 580px;
+}
+
+.onDark .subtitle { color: var(--color-text-on-dark-muted); }
+
+.divider {
+  width: 40px;
+  height: 3px;
+  background: var(--color-gold-500);
+  margin-top: var(--space-4);
+  border-radius: 2px;
+}
+
+.centered .divider { margin-left: auto; margin-right: auto; }

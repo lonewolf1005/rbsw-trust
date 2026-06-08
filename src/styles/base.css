@@ -1,0 +1,31 @@
+/* ============================================================
+   Base element styles — v3
+   ============================================================ */
+
+body {
+  font: var(--text-body);
+  color: var(--color-text-primary);
+  background-color: var(--color-bg-primary);
+  overflow-x: hidden;
+}
+
+h1 { font: var(--text-h1); letter-spacing: var(--ls-tight); color: var(--color-slate-900); }
+h2 { font: var(--text-h2); letter-spacing: var(--ls-tight); color: var(--color-slate-900); }
+h3 { font: var(--text-h3); color: var(--color-slate-900); }
+h4 { font: var(--text-h4); color: var(--color-slate-800); }
+
+p {
+  color: var(--color-text-secondary);
+  max-width: 70ch;
+}
+
+p + p {
+  margin-top: var(--space-4);
+}
+
+strong { font-weight: 600; }
+
+::selection {
+  background-color: var(--color-blue-100);
+  color: var(--color-blue-900);
+}

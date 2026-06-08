@@ -1,0 +1,17 @@
+/* Badge v3 */
+.badge {
+  display: inline-flex;
+  align-items: center;
+  padding: 4px 10px;
+  font: var(--text-caption);
+  letter-spacing: var(--ls-wide);
+  text-transform: uppercase;
+  border-radius: var(--radius-full);
+  white-space: nowrap;
+}
+
+.healthcare { background: #fef2f2; color: #b91c1c; }
+.education { background: #eff6ff; color: #1d4ed8; }
+.infrastructure { background: #f0fdf4; color: #15803d; }
+.welfare, .socialWelfare { background: #faf5ff; color: #7c3aed; }
+.default { background: var(--color-slate-100); color: var(--color-slate-600); }

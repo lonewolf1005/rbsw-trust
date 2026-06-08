@@ -1,0 +1,29 @@
+/* CTASection v3 */
+.cta {
+  background: linear-gradient(135deg, var(--color-blue-900) 0%, var(--color-blue-700) 100%);
+  position: relative; overflow: hidden;
+}
+
+.ctaBg {
+  position: absolute; inset: 0;
+  background: radial-gradient(circle 600px at 60% 50%, rgba(247, 168, 27, 0.08) 0%, transparent 50%);
+  pointer-events: none;
+}
+
+.ctaInner {
+  position: relative; z-index: 1;
+  text-align: center;
+  max-width: 600px; margin: 0 auto;
+}
+
+.ctaOverline {
+  font: var(--text-overline);
+  letter-spacing: var(--ls-wider);
+  text-transform: uppercase;
+  color: var(--color-gold-400);
+  margin-bottom: var(--space-3);
+}
+
+.ctaTitle { font: var(--text-h2); color: #fff; margin-bottom: var(--space-4); }
+.ctaDesc { font: var(--text-body); color: var(--color-text-on-dark-muted); margin-bottom: var(--space-7); }
+.ctaActions { display: flex; gap: var(--space-4); justify-content: center; flex-wrap: wrap; }

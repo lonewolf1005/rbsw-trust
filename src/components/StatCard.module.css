@@ -1,0 +1,34 @@
+/* StatCard v3 */
+.card { text-align: center; padding: var(--space-6) var(--space-5); }
+
+.icon {
+  width: 52px; height: 52px;
+  margin: 0 auto var(--space-4);
+  border-radius: var(--radius-lg);
+  background: rgba(247, 168, 27, 0.12);
+  display: flex; align-items: center; justify-content: center;
+  color: var(--color-gold-400);
+}
+
+.icon svg { width: 24px; height: 24px; }
+
+.value {
+  font: 700 2.5rem/1 var(--font-heading);
+  color: #fff;
+  letter-spacing: var(--ls-tight);
+  margin-bottom: var(--space-2);
+}
+
+.label {
+  font: 600 0.8125rem/1.3 var(--font-heading);
+  color: var(--color-gold-400);
+  margin-bottom: var(--space-2);
+  letter-spacing: var(--ls-wide);
+  text-transform: uppercase;
+}
+
+.description {
+  font: var(--text-body-sm);
+  color: var(--color-text-on-dark-muted);
+  font-size: 0.8125rem;
+}

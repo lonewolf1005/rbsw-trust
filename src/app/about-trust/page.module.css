@@ -1,0 +1,30 @@
+/* About Trust v3 */
+.vmGrid { display: grid; grid-template-columns: 1fr 1fr; gap: var(--space-6); }
+@media (max-width: 768px) { .vmGrid { grid-template-columns: 1fr; } }
+
+.vmCard { background: var(--color-slate-50); border: 1px solid var(--color-slate-100); border-radius: var(--radius-xl); padding: var(--space-7); }
+.vmIcon { width: 48px; height: 48px; border-radius: var(--radius-lg); background: var(--color-blue-50); display: flex; align-items: center; justify-content: center; color: var(--color-blue-600); margin-bottom: var(--space-4); }
+.vmTitle { font: var(--text-h3); color: var(--color-slate-900); margin-bottom: var(--space-3); }
+.vmText { font: var(--text-body); color: var(--color-text-secondary); line-height: 1.8; }
+
+.purposeSection { max-width: 760px; margin: 0 auto; text-align: center; }
+.purposeText { font: var(--text-body); color: var(--color-text-secondary); line-height: 1.85; margin-bottom: var(--space-4); max-width: none; }
+
+.focusCard { background: var(--color-slate-50); border: 1px solid var(--color-slate-100); border-radius: var(--radius-xl); padding: var(--space-6); text-align: center; transition: all var(--transition-base); }
+.focusCard:hover { box-shadow: var(--shadow-md); transform: translateY(-2px); }
+.focusEmoji { font-size: 2rem; margin-bottom: var(--space-3); }
+.focusTitle { font: var(--text-h4); color: var(--color-slate-900); margin-bottom: var(--space-2); }
+.focusDesc { font: var(--text-body-sm); color: var(--color-text-secondary); line-height: 1.7; }
+
+.govGrid { display: grid; grid-template-columns: 1fr 1fr; gap: var(--space-5); }
+@media (max-width: 768px) { .govGrid { grid-template-columns: 1fr; } }
+.govItem { padding: var(--space-5); border-left: 3px solid var(--color-gold-500); background: var(--color-white); border-radius: 0 var(--radius-md) var(--radius-md) 0; }
+.govTitle { font: var(--text-h4); color: var(--color-slate-900); margin-bottom: var(--space-2); }
+.govDesc { font: var(--text-body-sm); color: var(--color-text-secondary); line-height: 1.75; }
+
+.roadmapGrid { display: grid; grid-template-columns: repeat(3, 1fr); gap: var(--space-6); }
+@media (max-width: 768px) { .roadmapGrid { grid-template-columns: 1fr; } }
+.roadmapItem { background: var(--color-slate-50); border: 1px solid var(--color-slate-100); border-radius: var(--radius-xl); padding: var(--space-6); text-align: center; }
+.roadmapPhase { font: var(--text-overline); color: var(--color-blue-600); letter-spacing: var(--ls-wider); text-transform: uppercase; margin-bottom: var(--space-2); }
+.roadmapTitle { font: var(--text-h4); color: var(--color-slate-900); margin-bottom: var(--space-3); }
+.roadmapDesc { font: var(--text-body-sm); color: var(--color-text-secondary); line-height: 1.75; }

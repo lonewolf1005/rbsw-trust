@@ -1,0 +1,9 @@
+/* ============================================================
+   RBSW Trust — Global Styles
+   Aggregator for all global CSS
+   ============================================================ */
+
+@import '../styles/tokens.css';
+@import '../styles/reset.css';
+@import '../styles/base.css';
+@import '../styles/utilities.css';

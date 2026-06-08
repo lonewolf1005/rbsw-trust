@@ -1,0 +1,59 @@
+/* Homepage v3 */
+.twoCol { display: grid; grid-template-columns: 1fr 1fr; gap: var(--space-8); align-items: start; }
+@media (max-width: 768px) { .twoCol { grid-template-columns: 1fr; gap: var(--space-6); } }
+
+.bodyText { font: var(--text-body); color: var(--color-text-secondary); margin-top: var(--space-4); line-height: 1.8; }
+.aboutAction { margin-top: var(--space-5); }
+
+.highlightCard {
+  background: var(--color-white);
+  border: 1px solid var(--color-slate-200);
+  border-radius: var(--radius-xl);
+  padding: var(--space-7);
+  box-shadow: var(--shadow-md);
+}
+
+.highlightIcon {
+  width: 48px; height: 48px;
+  border-radius: var(--radius-lg);
+  background: var(--color-blue-50);
+  display: flex; align-items: center; justify-content: center;
+  color: var(--color-blue-600);
+  margin-bottom: var(--space-5);
+}
+
+.highlightTitle { font: var(--text-h4); color: var(--color-slate-900); margin-bottom: var(--space-2); }
+.highlightText { font: var(--text-body-sm); color: var(--color-text-secondary); line-height: 1.75; }
+.highlightDivider { width: 100%; height: 1px; background: var(--color-slate-100); margin: var(--space-5) 0; }
+
+.legacySection { text-align: center; max-width: 780px; margin: 0 auto; }
+.legacyText { font: var(--text-body); color: var(--color-text-secondary); line-height: 1.85; margin: 0 auto var(--space-7); max-width: 660px; }
+
+.legacyTimeline { display: flex; align-items: center; justify-content: center; gap: 0; margin-top: var(--space-4); }
+.legacyStep { text-align: center; padding: 0 var(--space-6); }
+.legacyYear { font: 700 1.5rem/1 var(--font-heading); color: var(--color-blue-700); margin-bottom: var(--space-1); }
+.legacyLabel { font: var(--text-caption); color: var(--color-slate-400); letter-spacing: var(--ls-wide); text-transform: uppercase; }
+.legacyLine { width: 40px; height: 2px; background: var(--color-gold-400); flex-shrink: 0; }
+
+@media (max-width: 640px) {
+  .legacyTimeline { flex-wrap: wrap; gap: var(--space-4); }
+  .legacyLine { display: none; }
+  .legacyStep { flex: 0 0 45%; }
+}
+
+.sectionAction { text-align: center; margin-top: var(--space-7); }
+
+.donorPreview { text-align: center; }
+.donorBadges { display: flex; justify-content: center; gap: var(--space-4); flex-wrap: wrap; }
+
+.donorBadge {
+  display: flex; align-items: center; gap: var(--space-2);
+  padding: var(--space-3) var(--space-5);
+  background: var(--color-slate-50);
+  border: 1px solid var(--color-slate-200);
+  border-radius: var(--radius-full);
+  font: 500 0.875rem/1 var(--font-body);
+  color: var(--color-slate-700);
+}
+
+.donorBadgeIcon { color: var(--color-gold-500); font-size: 0.75rem; }
